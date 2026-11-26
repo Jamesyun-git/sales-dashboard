@@ -7,3 +7,6 @@ __pycache__/
 
 # 교수자용 정답 서버 코드 (파일 안내문: 학생에게 배포하지 않음)
 main.py
+
+# Streamlit 비밀값 (API 키 등). 배포 시에는 Community Cloud의 Secrets 설정에 넣는다
+.streamlit/secrets.toml
